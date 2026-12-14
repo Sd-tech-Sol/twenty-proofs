@@ -38,6 +38,24 @@ No registration. No payment. Just the challenge.
 | Size | 2240 × 3060 pixels |
 | SHA-256 | `8371d9c7f1b2e61aab91dd34574cd1e74f3e965fecdbab7dc5d4a623ebad5f04` |
 
+<details>
+<summary>Check your copy before starting</summary>
+
+Open a terminal in the download folder. Run the command for your system and compare the 64 hexadecimal characters with the SHA-256 above. Uppercase and lowercase are equivalent. If they differ, download the original PNG again before looking for clues.
+
+```powershell
+(Get-FileHash -LiteralPath .\twenty-proofs-portrait.png -Algorithm SHA256).Hash
+```
+
+```sh
+# macOS
+shasum -a 256 twenty-proofs-portrait.png
+# Linux
+sha256sum twenty-proofs-portrait.png
+```
+
+</details>
+
 Always work from the original PNG. Previews, screenshots and resized copies do not carry the same information.
 
 ---
@@ -63,6 +81,24 @@ Aucune inscription. Aucun paiement. Seulement le défi.
 | Format | PNG, sans perte |
 | Dimensions | 2240 × 3060 pixels |
 | SHA-256 | `8371d9c7f1b2e61aab91dd34574cd1e74f3e965fecdbab7dc5d4a623ebad5f04` |
+
+<details>
+<summary>Vérifier votre copie avant de commencer</summary>
+
+Ouvrez un terminal dans le dossier de téléchargement. Exécutez la commande de votre système et comparez les 64 caractères hexadécimaux avec le SHA-256 ci-dessus. Les majuscules et les minuscules sont équivalentes. En cas de différence, téléchargez à nouveau le PNG original avant de chercher des indices.
+
+```powershell
+(Get-FileHash -LiteralPath .\twenty-proofs-portrait.png -Algorithm SHA256).Hash
+```
+
+```sh
+# macOS
+shasum -a 256 twenty-proofs-portrait.png
+# Linux
+sha256sum twenty-proofs-portrait.png
+```
+
+</details>
 
 Travaillez toujours à partir du PNG original. Les aperçus, captures d'écran et copies redimensionnées ne contiennent pas les mêmes informations.
 
